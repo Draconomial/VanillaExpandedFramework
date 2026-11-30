@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <VRE_TabAnimalGenes>基因</VRE_TabAnimalGenes>
+  <VRE_AnimalGenes>动物基因</VRE_AnimalGenes>
+  <VRE_FamilyTag>基因类别</VRE_FamilyTag>
+  <VRE_AnimalGenesFeratypeDesc>此品种具有的基因。</VRE_AnimalGenesFeratypeDesc>
+  <VRE_Feratype>品种</VRE_Feratype>
+  <VRE_AnimalGenesDesc>此动物具有的基因</VRE_AnimalGenesDesc>
+  <VRE_StatsReport_Genes>相关动物基因</VRE_StatsReport_Genes>
+  <VRE_MoreInfoInInfoScreen>更多详情见该品种的信息面板。</VRE_MoreInfoInInfoScreen>
+  <VRE_AnimalIllness>动物患病平均间隔</VRE_AnimalIllness>
+  <VRE_AnimalTantrum>动物发脾气平均间隔</VRE_AnimalTantrum>
+  <VRE_Trainability>可训练程度</VRE_Trainability>
+  <VRE_Stability>遗传稳定性</VRE_Stability>
+  <VRE_StabilityDesc>遗传稳定性反映动物遗传编码的复杂程度，并影响基因遗传的可预测性。\n\n稳定性高时，后代通常继承接近双亲平均水平的基因。稳定性低时，后代更可能偏离双亲的性状，趋向自然中值。</VRE_StabilityDesc>
+  <VRE_Days>天</VRE_Days>
+  <VRE_LifespanFactor>寿命</VRE_LifespanFactor>
+  <VRE_LifespanFactorDesc>由遗传稳定性决定的动物寿命系数。</VRE_LifespanFactorDesc>
+  <VRE_FeratypeFamily>繁育家族</VRE_FeratypeFamily>
+  <VRE_FeratypeFamilyDesc>此品种属于{0}繁育家族。\n\n{1}</VRE_FeratypeFamilyDesc>
+  <VRE_AllowedPartners>可交配品种</VRE_AllowedPartners>
+  <VRE_AllowedPartnersDesc>列出{0}繁育家族中所有可与此动物繁育后代的品种。</VRE_AllowedPartnersDesc>
+  <VRE_NotPregnant>此动物未怀孕</VRE_NotPregnant>
+  <VRE_StillbornLabel>{0}死胎</VRE_StillbornLabel>
+  <VRE_StillbornDesc>你的{0}{1}产下了一只死胎。</VRE_StillbornDesc>
+  <VRE_SpecializedGene>特化基因</VRE_SpecializedGene>
+  <VRE_SpecializedGeneDesc>只有品种本身含有同类基因的后代才能继承此基因。</VRE_SpecializedGeneDesc>
+  <VRE_PreventSlaughter>禁止屠宰</VRE_PreventSlaughter>
+  <VRE_PreventSlaughterDesc>禁止手动指定或自动安排屠宰此动物。</VRE_PreventSlaughterDesc>
+</LanguageData>
